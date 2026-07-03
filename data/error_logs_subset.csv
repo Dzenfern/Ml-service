@@ -1,0 +1,151 @@
+message,category
+Connection timeout while waiting for database response,DATABASE_ERROR
+Foreign key constraint violation: cannot add child row,DATABASE_ERROR
+SQL exception while executing prepared statement,DATABASE_ERROR
+Database server not responding after 5 retry attempts,DATABASE_ERROR
+Foreign key constraint violation: cannot add child row,DATABASE_ERROR
+Connection timeout while waiting for database response,DATABASE_ERROR
+Foreign key constraint violation: cannot add child row,DATABASE_ERROR
+"Database connection pool exhausted - max: 100, active: 100",DATABASE_ERROR
+Connection refused to database server at 10.0.1.15:5432,DATABASE_ERROR
+Connection timeout while waiting for database response,DATABASE_ERROR
+Database server not responding after 5 retry attempts,DATABASE_ERROR
+Database server not responding after 5 retry attempts,DATABASE_ERROR
+Connection refused to database server at 10.0.1.15:5432,DATABASE_ERROR
+"Database connection pool exhausted - max: 100, active: 100",DATABASE_ERROR
+Deadlock found when trying to get lock; transaction rolled back,DATABASE_ERROR
+Query timeout exceeded for SELECT on table users,DATABASE_ERROR
+Database server not responding after 5 retry attempts,DATABASE_ERROR
+Connection refused to database server at 10.0.1.15:5432,DATABASE_ERROR
+Deadlock found when trying to get lock; transaction rolled back,DATABASE_ERROR
+SQL exception while executing prepared statement,DATABASE_ERROR
+Query timeout exceeded for SELECT on table users,DATABASE_ERROR
+Query timeout exceeded for SELECT on table users,DATABASE_ERROR
+"Database connection pool exhausted - max: 100, active: 100",DATABASE_ERROR
+Connection timeout while waiting for database response,DATABASE_ERROR
+Query timeout exceeded for SELECT on table users,DATABASE_ERROR
+"Database connection pool exhausted - max: 100, active: 100",DATABASE_ERROR
+Connection timeout while waiting for database response,DATABASE_ERROR
+"Database connection pool exhausted - max: 100, active: 100",DATABASE_ERROR
+Database server not responding after 5 retry attempts,DATABASE_ERROR
+SQL exception while executing prepared statement,DATABASE_ERROR
+DNS lookup failed for api.example.com after 3 attempts,NETWORK_ERROR
+Connection reset by peer during data transfer,NETWORK_ERROR
+DNS lookup failed for api.example.com after 3 attempts,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+DNS lookup failed for api.example.com after 3 attempts,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+Socket timeout reading from api.external.com:443,NETWORK_ERROR
+Too many connections - rate limited (HTTP 429),NETWORK_ERROR
+Connection reset by peer during data transfer,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+Connection refused to payment-gateway:8080,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+Connection timeout to upstream server after 10s,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+SSL handshake failed - certificate_unknown,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+Connection timeout to upstream server after 10s,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+Too many connections - rate limited (HTTP 429),NETWORK_ERROR
+SSL handshake failed - certificate_unknown,NETWORK_ERROR
+SSL handshake failed - certificate_unknown,NETWORK_ERROR
+Too many connections - rate limited (HTTP 429),NETWORK_ERROR
+Host unreachable: internal-service.local,NETWORK_ERROR
+"Network interface eth0 is down, failing over",NETWORK_ERROR
+DNS lookup failed for api.example.com after 3 attempts,NETWORK_ERROR
+Connection refused to payment-gateway:8080,NETWORK_ERROR
+SSL handshake failed - certificate_unknown,NETWORK_ERROR
+Connection refused to payment-gateway:8080, 
+OAuth2 token refresh failed for provider google,AUTH_ERROR
+Invalid username or password for user admin,AUTH_ERROR
+JWT signature validation failed,AUTH_ERROR
+JWT token expired at 2026-06-05 13:30:00 UTC,AUTH_ERROR
+JWT signature validation failed,AUTH_ERROR
+JWT token expired at 2026-06-05 13:30:00 UTC,AUTH_ERROR
+Invalid username or password for user admin,AUTH_ERROR
+Session expired - user must re-authenticate,AUTH_ERROR
+MFA verification failed for user admin,AUTH_ERROR
+OAuth2 token refresh failed for provider google,AUTH_ERROR
+Access denied - insufficient permissions for role ADMIN,AUTH_ERROR
+MFA verification failed for user admin,AUTH_ERROR
+Session expired - user must re-authenticate,AUTH_ERROR
+Invalid username or password for user admin,AUTH_ERROR
+JWT signature validation failed,AUTH_ERROR
+Session expired - user must re-authenticate,AUTH_ERROR
+API key invalid or revoked,AUTH_ERROR
+JWT signature validation failed,AUTH_ERROR
+Invalid username or password for user admin,AUTH_ERROR
+Certificate authentication failed,AUTH_ERROR
+MFA verification failed for user admin,AUTH_ERROR
+Certificate authentication failed,AUTH_ERROR
+Session expired - user must re-authenticate,AUTH_ERROR
+API key invalid or revoked,AUTH_ERROR
+API key invalid or revoked,AUTH_ERROR
+JWT signature validation failed,AUTH_ERROR
+Certificate authentication failed,AUTH_ERROR
+JWT token expired at 2026-06-05 13:30:00 UTC,AUTH_ERROR
+Unauthorized - authentication required,AUTH_ERROR
+OAuth2 token refresh failed for provider google,AUTH_ERROR
+ArithmeticException: Division by zero,APPLICATION_ERROR
+TimeoutException: Operation did not complete within 30000ms,APPLICATION_ERROR
+StackOverflowError - infinite recursion detected,APPLICATION_ERROR
+TimeoutException: Operation did not complete within 30000ms,APPLICATION_ERROR
+IllegalStateException: Cannot transition from state PENDING to COMPLETED,APPLICATION_ERROR
+StackOverflowError - infinite recursion detected,APPLICATION_ERROR
+ClassNotFoundException: com.example.CustomSerializer,APPLICATION_ERROR
+NullPointerException: Cannot invoke method because object is null,APPLICATION_ERROR
+IndexOutOfBoundsException: Index 15 out of bounds for length 10,APPLICATION_ERROR
+TimeoutException: Operation did not complete within 30000ms,APPLICATION_ERROR
+ClassNotFoundException: com.example.CustomSerializer,APPLICATION_ERROR
+NullPointerException: Cannot invoke method because object is null,APPLICATION_ERROR
+ConcurrentModificationException during collection iteration,APPLICATION_ERROR
+StackOverflowError - infinite recursion detected,APPLICATION_ERROR
+ArithmeticException: Division by zero,APPLICATION_ERROR
+ClassNotFoundException: com.example.CustomSerializer,APPLICATION_ERROR
+TimeoutException: Operation did not complete within 30000ms,APPLICATION_ERROR
+ConcurrentModificationException during collection iteration,APPLICATION_ERROR
+ArithmeticException: Division by zero,APPLICATION_ERROR
+TimeoutException: Operation did not complete within 30000ms,APPLICATION_ERROR
+ConcurrentModificationException during collection iteration,APPLICATION_ERROR
+ArithmeticException: Division by zero,APPLICATION_ERROR
+IllegalStateException: Cannot transition from state PENDING to COMPLETED,APPLICATION_ERROR
+NullPointerException: Cannot invoke method because object is null,APPLICATION_ERROR
+NullPointerException: Cannot invoke method because object is null,APPLICATION_ERROR
+ClassNotFoundException: com.example.CustomSerializer,APPLICATION_ERROR
+OutOfMemoryError: Java heap space - heap usage 3500MB,APPLICATION_ERROR
+IllegalStateException: Cannot transition from state PENDING to COMPLETED,APPLICATION_ERROR
+ArithmeticException: Division by zero,APPLICATION_ERROR
+TimeoutException: Operation did not complete within 30000ms,APPLICATION_ERROR
+Circuit breaker opened - service unavailable,GENERAL
+Unexpected error occurred while processing request,GENERAL
+Operation failed - retry exhausted after 5 attempts,GENERAL
+Serialization error - cannot deserialize Integer,GENERAL
+Circuit breaker opened - service unavailable,GENERAL
+Unexpected error occurred while processing request,GENERAL
+Circuit breaker opened - service unavailable,GENERAL
+Operation failed - retry exhausted after 5 attempts,GENERAL
+Circuit breaker opened - service unavailable,GENERAL
+Validation error - 3 errors found in input,GENERAL
+Configuration error - invalid property db.url,GENERAL
+Unknown exception type caught during processing,GENERAL
+Unknown exception type caught during processing,GENERAL
+Operation failed - retry exhausted after 5 attempts,GENERAL
+Unexpected error occurred while processing request,GENERAL
+Circuit breaker opened - service unavailable,GENERAL
+Validation error - 3 errors found in input,GENERAL
+Configuration error - invalid property db.url,GENERAL
+Serialization error - cannot deserialize Integer,GENERAL
+Validation error - 3 errors found in input,GENERAL
+Unknown exception type caught during processing,GENERAL
+Validation error - 3 errors found in input,GENERAL
+Validation error - 3 errors found in input,GENERAL
+Service startup failed - port already in use,GENERAL
+Circuit breaker opened - service unavailable,GENERAL
+Resource exhausted - no more available threads,GENERAL
+Unexpected error occurred while processing request,GENERAL
+Resource exhausted - no more available threads,GENERAL
+Operation failed - retry exhausted after 5 attempts,GENERAL
+Unexpected error occurred while processing request,GENERAL

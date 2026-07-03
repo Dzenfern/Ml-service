@@ -1,0 +1,132 @@
+message,category
+Connection timeout while calling postgres,DATABASE_ERROR
+Database connection refused,DATABASE_ERROR
+Failed to execute SQL query,DATABASE_ERROR
+Socket timeout during API call,NETWORK_ERROR
+Unable to connect to downstream service,NETWORK_ERROR
+HTTP 504 gateway timeout,NETWORK_ERROR
+NullPointerException in UserService,APPLICATION_ERROR
+IndexOutOfBoundsException occurred,APPLICATION_ERROR
+Failed authentication for user,AUTH_ERROR
+JWT token expired,AUTH_ERROR
+Invalid credentials provided,AUTH_ERROR
+Unexpected exception occurred,GENERAL
+Unknown error processing request,GENERAL
+Connection timeout while calling postgres,DATABASE_ERROR
+Database connection refused,DATABASE_ERROR
+Failed to execute SQL query,DATABASE_ERROR
+Socket timeout during API call,NETWORK_ERROR
+Unable to connect to downstream service,NETWORK_ERROR
+HTTP 504 gateway timeout,NETWORK_ERROR
+NullPointerException in UserService,APPLICATION_ERROR
+IndexOutOfBoundsException occurred,APPLICATION_ERROR
+Failed authentication for user,AUTH_ERROR
+JWT token expired,AUTH_ERROR
+Invalid credentials provided,AUTH_ERROR
+Unexpected exception occurred,GENERAL
+Unknown error processing request,GENERAL
+Connection pool exhausted,DATABASE_ERROR
+Deadlock detected in transaction,DATABASE_ERROR
+Table does not exist in schema,DATABASE_ERROR
+Unique constraint violation on insert,DATABASE_ERROR
+Foreign key constraint failed on update,DATABASE_ERROR
+Query execution timed out after 30s,DATABASE_ERROR
+JDBC driver initialization failed,DATABASE_ERROR
+Failed to acquire database lock,DATABASE_ERROR
+Transaction rollback failed,DATABASE_ERROR
+Connection reset by database server,DATABASE_ERROR
+Too many connections to database,DATABASE_ERROR
+Column not found in result set,DATABASE_ERROR
+Database schema migration failed,DATABASE_ERROR
+Out of memory during query execution,DATABASE_ERROR
+Datasource unavailable,DATABASE_ERROR
+Invalid SQL syntax in prepared statement,DATABASE_ERROR
+Sequence generation failed,DATABASE_ERROR
+Hibernate session factory creation failed,DATABASE_ERROR
+Batch update failed mid-execution,DATABASE_ERROR
+Index creation failed on table,DATABASE_ERROR
+SSL handshake failed with remote host,NETWORK_ERROR
+DNS resolution failed for host,NETWORK_ERROR
+Connection refused on port 8080,NETWORK_ERROR
+Request timed out after 30000ms,NETWORK_ERROR
+Read timeout on socket connection,NETWORK_ERROR
+TLS certificate validation failed,NETWORK_ERROR
+Remote host closed connection unexpectedly,NETWORK_ERROR
+No route to host,NETWORK_ERROR
+HTTP 503 service unavailable,NETWORK_ERROR
+Upstream service returned 502 bad gateway,NETWORK_ERROR
+Max retry attempts exceeded for endpoint,NETWORK_ERROR
+Connection reset by peer,NETWORK_ERROR
+Proxy connection establishment failed,NETWORK_ERROR
+Network unreachable,NETWORK_ERROR
+Peer certificate rejected by chain validator,NETWORK_ERROR
+Circuit breaker open for downstream service,NETWORK_ERROR
+Load balancer health check failed,NETWORK_ERROR
+Service discovery failed to resolve host,NETWORK_ERROR
+TCP connection timed out,NETWORK_ERROR
+Webhook delivery failed after retries,NETWORK_ERROR
+gRPC channel failed to connect,NETWORK_ERROR
+StackOverflowError in recursive method,APPLICATION_ERROR
+ClassCastException in OrderProcessor,APPLICATION_ERROR
+IllegalArgumentException invalid input value,APPLICATION_ERROR
+ConcurrentModificationException in list iterator,APPLICATION_ERROR
+NumberFormatException parsing request body,APPLICATION_ERROR
+OutOfMemoryError Java heap space,APPLICATION_ERROR
+IllegalStateException transaction already closed,APPLICATION_ERROR
+UnsupportedOperationException on immutable collection,APPLICATION_ERROR
+FileNotFoundException config file missing,APPLICATION_ERROR
+ArithmeticException division by zero,APPLICATION_ERROR
+NoSuchMethodException on reflection invocation,APPLICATION_ERROR
+ObjectMappingException deserializing response payload,APPLICATION_ERROR
+BeanCreationException in ApplicationContext,APPLICATION_ERROR
+DataIntegrityViolationException in repository layer,APPLICATION_ERROR
+ConstraintViolationException thrown during save,APPLICATION_ERROR
+SerializationException encoding response body,APPLICATION_ERROR
+InstantiationException failed to create bean,APPLICATION_ERROR
+IOException reading from input stream,APPLICATION_ERROR
+ResourceNotFoundException entity not found,APPLICATION_ERROR
+Unexpected null value in payment processor,APPLICATION_ERROR
+ThreadDeath exception in worker thread,APPLICATION_ERROR
+Failed to parse JSON in request body,APPLICATION_ERROR
+InvalidFormatException in response mapper,APPLICATION_ERROR
+Access token missing from request headers,AUTH_ERROR
+User account is locked,AUTH_ERROR
+OAuth2 token introspection failed,AUTH_ERROR
+User session has expired,AUTH_ERROR
+CSRF token mismatch detected,AUTH_ERROR
+API key is invalid or revoked,AUTH_ERROR
+User not authorized to access resource,AUTH_ERROR
+Password reset token has expired,AUTH_ERROR
+Multi-factor authentication challenge failed,AUTH_ERROR
+Refresh token not found or invalid,AUTH_ERROR
+Authorization header is malformed,AUTH_ERROR
+Requested scope not granted for token,AUTH_ERROR
+User account has been disabled,AUTH_ERROR
+Token signature verification failed,AUTH_ERROR
+Permission denied for requested endpoint,AUTH_ERROR
+Identity provider returned authorization error,AUTH_ERROR
+Login attempt blocked due to rate limiting,AUTH_ERROR
+Certificate-based authentication failed,AUTH_ERROR
+Insufficient privileges to perform operation,AUTH_ERROR
+Role assignment failed for user,AUTH_ERROR
+Service account credentials expired,AUTH_ERROR
+Unhandled exception in request pipeline,GENERAL
+Internal server error,GENERAL
+Unexpected error during workflow execution,GENERAL
+Error processing background job,GENERAL
+Unrecognized error code received from service,GENERAL
+System encountered unexpected state,GENERAL
+Operation failed with unknown cause,GENERAL
+Retry limit reached with no resolution,GENERAL
+Scheduler task failed unexpectedly,GENERAL
+Configuration error detected at startup,GENERAL
+Process terminated abnormally,GENERAL
+Fatal error during application startup,GENERAL
+Graceful shutdown interrupted by error,GENERAL
+Unclassified runtime exception thrown,GENERAL
+Worker thread encountered unexpected error,GENERAL
+Error encountered during batch processing,GENERAL
+Service health check returned error,GENERAL
+Initialization failed with no stack trace,GENERAL
+Memory allocation failed in runtime,GENERAL
+Unexpected response received from dependency,GENERAL
